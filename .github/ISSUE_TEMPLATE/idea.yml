@@ -1,0 +1,19 @@
+name: "יש לי רעיון"
+description: "הצעה לשיפור"
+title: "רעיון: "
+body:
+  - type: markdown
+    attributes:
+      value: "הפנייה גלויה לכולם. לא כותבים כאן סיסמאות, קודים או פרטים של לקוחות."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "מה חסר או אפשר לשפר?"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "במה זה יעזור לך?"
+    validations:
+      required: false
