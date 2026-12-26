@@ -1,0 +1,25 @@
+name: "בעיית נגישות"
+description: "משהו באתר או בתוכנה שקשה לקרוא, לשמוע או להפעיל"
+title: "נגישות: "
+body:
+  - type: markdown
+    attributes:
+      value: "הפנייה גלויה לכולם. לא כותבים כאן סיסמאות, קודים או פרטים של לקוחות."
+  - type: input
+    id: where
+    attributes:
+      label: "באיזה עמוד או מסך זה קרה?"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "מה ניסית לעשות, ומה הפריע?"
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: "באיזה דפדפן או קורא מסך השתמשת?"
+    validations:
+      required: false
