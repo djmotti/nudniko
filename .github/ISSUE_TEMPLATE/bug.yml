@@ -1,0 +1,31 @@
+name: "משהו לא עובד"
+description: "תקלה בתוכנה או בהתקנה"
+title: "תקלה: "
+body:
+  - type: markdown
+    attributes:
+      value: "הפנייה גלויה לכולם. לא כותבים כאן סיסמאות, קודים או פרטים של לקוחות."
+  - type: textarea
+    id: what
+    attributes:
+      label: "מה קרה?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "מה עשית לפני שזה קרה?"
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "איזו גרסה של נודניקו?"
+    validations:
+      required: false
+  - type: input
+    id: windows
+    attributes:
+      label: "איזו גרסה של ווינדוס?"
+    validations:
+      required: false
