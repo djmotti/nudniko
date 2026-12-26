@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>נודניקו: תזכורות שלא מוותרות עד שסיימת</title>
+<meta name="description" content="תוכנת משימות לווינדוס, בעברית. מקפיצה כל משימה בשעה שלה, ומזכירה שוב עד שמסמנים שסיימת.">
+<meta property="og:title" content="נודניקו">
+<meta property="og:description" content="לא מוותר עד שסיימת. תוכנת משימות לווינדוס, בעברית.">
+<meta property="og:image" content="https://djmotti.github.io/nudniko/img/share.png">
+<meta property="og:locale" content="he_IL">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="anim.css">
+<link rel="stylesheet" href="style.css">
+<script src="a11y-early.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="hero">
+  <nav aria-label="ראשי"><a href="#day">איך זה עובד</a><a href="#install">התקנה</a><a href="contact.html">יצירת קשר</a><a href="accessibility.html">נגישות</a></nav>
+  <div class="wrap">
+    <div class="say">
+      <h1>נודניקו</h1>
+      <p class="lead">לא מוותר עד שסיימת.</p>
+      <p>תוכנת משימות לווינדוס, בעברית. כל משימה קופצת בשעה שלה, וחוזרת לקפוץ עד שמסמנים שהיא הושלמה.</p>
+      <a class="dl" href="https://github.com/djmotti/nudniko/releases/latest/download/Nudniko-Setup.zip">הורדה לווינדוס</a>
+      <p class="meta">גרסה 0.2.2, קובץ ZIP של כ־104 מגה. ווינדוס 10 ומעלה, 64 ביט.</p>
+    </div>
+    <button class="bell" id="bell" aria-label="לצלצל בפעמון שוב"><svg aria-hidden="true" viewBox="440 50 440 444" class="art"><g class="dial" stroke="#0f1a33" stroke-linecap="round" fill="none"><path d="M660.0 82.0L660.0 59.0" stroke-width="8"/><path d="M681.2 70.1L682.3 60.2" stroke-width="3"/><path d="M702.2 73.4L704.3 63.7" stroke-width="3"/><path d="M722.7 78.9L725.8 69.4" stroke-width="3"/><path d="M742.6 86.6L746.6 77.4" stroke-width="3"/><path d="M755.0 107.5L766.5 87.5" stroke-width="8"/><path d="M779.3 107.8L785.2 99.7" stroke-width="3"/><path d="M795.8 121.1L802.5 113.7" stroke-width="3"/><path d="M810.9 136.2L818.3 129.5" stroke-width="3"/><path d="M824.2 152.7L832.3 146.8" stroke-width="3"/><path d="M824.5 177.0L844.5 165.5" stroke-width="8"/><path d="M845.4 189.4L854.6 185.4" stroke-width="3"/><path d="M853.1 209.3L862.6 206.2" stroke-width="3"/><path d="M858.6 229.8L868.3 227.7" stroke-width="3"/><path d="M861.9 250.8L871.8 249.7" stroke-width="3"/><path d="M850.0 272.0L873.0 272.0" stroke-width="8"/><path d="M861.9 293.2L871.8 294.3" stroke-width="3"/><path d="M858.6 314.2L868.3 316.3" stroke-width="3"/><path d="M853.1 334.7L862.6 337.8" stroke-width="3"/><path d="M845.4 354.6L854.6 358.6" stroke-width="3"/><path d="M824.5 367.0L844.5 378.5" stroke-width="8"/><path d="M824.2 391.3L832.3 397.2" stroke-width="3"/><path d="M810.9 407.8L818.3 414.5" stroke-width="3"/><path d="M795.8 422.9L802.5 430.3" stroke-width="3"/><path d="M779.3 436.2L785.2 444.3" stroke-width="3"/><path d="M755.0 436.5L766.5 456.5" stroke-width="8"/><path d="M742.6 457.4L746.6 466.6" stroke-width="3"/><path d="M722.7 465.1L725.8 474.6" stroke-width="3"/><path d="M702.2 470.6L704.3 480.3" stroke-width="3"/><path d="M681.2 473.9L682.3 483.8" stroke-width="3"/><path d="M660.0 462.0L660.0 485.0" stroke-width="8"/><path d="M638.8 473.9L637.7 483.8" stroke-width="3"/><path d="M617.8 470.6L615.7 480.3" stroke-width="3"/><path d="M597.3 465.1L594.2 474.6" stroke-width="3"/><path d="M577.4 457.4L573.4 466.6" stroke-width="3"/><path d="M565.0 436.5L553.5 456.5" stroke-width="8"/><path d="M540.7 436.2L534.8 444.3" stroke-width="3"/><path d="M524.2 422.9L517.5 430.3" stroke-width="3"/><path d="M509.1 407.8L501.7 414.5" stroke-width="3"/><path d="M495.8 391.3L487.7 397.2" stroke-width="3"/><path d="M495.5 367.0L475.5 378.5" stroke-width="8"/><path d="M474.6 354.6L465.4 358.6" stroke-width="3"/><path d="M466.9 334.7L457.4 337.8" stroke-width="3"/><path d="M461.4 314.2L451.7 316.3" stroke-width="3"/><path d="M458.1 293.2L448.2 294.3" stroke-width="3"/><path d="M470.0 272.0L447.0 272.0" stroke-width="8"/><path d="M458.1 250.8L448.2 249.7" stroke-width="3"/><path d="M461.4 229.8L451.7 227.7" stroke-width="3"/><path d="M466.9 209.3L457.4 206.2" stroke-width="3"/><path d="M474.6 189.4L465.4 185.4" stroke-width="3"/><path d="M495.5 177.0L475.5 165.5" stroke-width="8"/><path d="M495.8 152.7L487.7 146.8" stroke-width="3"/><path d="M509.1 136.2L501.7 129.5" stroke-width="3"/><path d="M524.2 121.1L517.5 113.7" stroke-width="3"/><path d="M540.7 107.8L534.8 99.7" stroke-width="3"/><path d="M565.0 107.5L553.5 87.5" stroke-width="8"/><path d="M577.4 86.6L573.4 77.4" stroke-width="3"/><path d="M597.3 78.9L594.2 69.4" stroke-width="3"/><path d="M617.8 73.4L615.7 63.7" stroke-width="3"/><path d="M638.8 70.1L637.7 60.2" stroke-width="3"/></g>
+<circle class="trail" pathLength="1" cx="660" cy="272" r="164" fill="none" stroke="#fff" stroke-width="7" transform="rotate(-90 660 272)"/>
+<circle class="hub" cx="660" cy="272" r="11" fill="#0f1a33"/>
+<g class="pop"><g transform="translate(660 272) scale(.62) translate(-660 -276)"><g stroke="#0f1a33" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M628 386v66h-26M694 386v66h-26"/></g>
+<g class="ring"><path d="M778 296q56 14 34 52-12 18-36 14" fill="none" stroke="#0f1a33" stroke-width="13" stroke-linecap="round"/><g class="arm"><path d="M546 300q-46 0-54-54" fill="none" stroke="#0f1a33" stroke-width="13" stroke-linecap="round"/><path d="M491 238v-32" stroke="#fff" stroke-width="15" stroke-linecap="round"/><circle cx="492" cy="242" r="19" fill="#fff"/><path d="M509 233l7-7" stroke="#fff" stroke-width="13" stroke-linecap="round"/></g><path d="M660 122v-16" stroke="#0f1a33" stroke-width="15" stroke-linecap="round"/><circle cx="660" cy="92" r="15" fill="none" stroke="#0f1a33" stroke-width="11"/><circle cx="660" cy="398" r="24" fill="#0f1a33"/><path d="M660 118C574 118 552 186 548 262 545 318 534 344 512 364 499 377 505 392 522 392H798C815 392 821 377 808 364 786 344 775 318 772 262 768 186 746 118 660 118Z" fill="#0038b8"/><path d="M586 190q14-32 40-44" fill="none" stroke="#5d86ee" stroke-width="11" stroke-linecap="round"/><path d="M518 379H802" stroke="#002a8a" stroke-width="13" stroke-linecap="round"/><ellipse cx="584" cy="312" rx="17" ry="11" fill="#ec7c2c" opacity=".85"/><ellipse cx="745" cy="318" rx="17" ry="11" fill="#ec7c2c" opacity=".85"/>
+<g><circle cx="616" cy="254" r="39" fill="#fff"/><g class="look"><circle cx="606" cy="258" r="20" fill="#0f1a33"/><circle cx="599" cy="250" r="6.5" fill="#fff"/></g></g>
+<g class="open"><circle cx="704" cy="254" r="39" fill="#fff"/><g class="look"><circle cx="694" cy="258" r="20" fill="#0f1a33"/><circle cx="687" cy="250" r="6.5" fill="#fff"/></g><path d="M663 254a41 41 0 0 1 82 0q-41-20-82 0Z" fill="#0038b8"/><path d="M666 247q38-17 76 0" fill="none" stroke="#0f1a33" stroke-width="7" stroke-linecap="round"/></g>
+<path class="wink" d="M670 262q34-30 70 0" fill="none" stroke="#0f1a33" stroke-width="11" stroke-linecap="round"/>
+<path class="brow" d="M584 196q26-24 58-8" fill="none" stroke="#0f1a33" stroke-width="11" stroke-linecap="round"/><path d="M684 211q28-8 52 4" fill="none" stroke="#0f1a33" stroke-width="11" stroke-linecap="round"/>
+<path d="M616 322Q664 346 712 306 712 362 668 364 630 364 616 322Z" fill="#0f1a33"/><path d="M640 352q28-18 52-6-12 18-26 18-14 0-26-12Z" fill="#ff8a7a"/><path d="M616 322Q664 346 712 306l-1 13Q666 356 622 335Z" fill="#fff"/><path d="M703 299q11 0 15 9" fill="none" stroke="#0f1a33" stroke-width="7" stroke-linecap="round"/></g></g></g>
+<g class="plane"><g transform="translate(660 108) rotate(90) scale(.86)"><path d="M0-52L34 34 0 18-34 34Z" fill="#fff"/><path d="M0-52L0 18-34 34Z" fill="#b9c8ea"/><path d="M0-52V18" stroke="#0f1a33" stroke-width="2.5"/></g></g></svg></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="day" id="day">
+  <div class="wrap">
+    <h2>משימה אחת, מההתחלה עד הסוף</h2>
+    <ol>
+      <li><time>10:30</time><div class="t"><h3>המשימה קופצת</h3><p>חלון כחול עולה מעל כל מה שפתוח, בדיוק בשעה שנקבעה. לוחצים "התחלתי".</p></div><img src="img/due.webp" width="500" height="258" alt="חלון כחול: הגיע הזמן למשימה, לסגור את דוח ההזמנות השבועי. כפתורים: התחלתי, פתיחת הרשימה."></li>
+      <li><time>10:31</time><div class="t"><h3>השעון רץ</h3><p>שעון קטן מופיע מעל השעון של המחשב וסופר את זמן העבודה. בהפסקה הוא נעצר לבד.</p></div><img class="sm" src="img/clock.webp" width="304" height="112" alt="שעון קטן שסופר את זמן העבודה, עם שם המשימה וכפתור סיימתי."></li>
+      <li><time>10:40</time><div class="t"><h3>עוד לא סיימת? אדום</h3><p>התזכורת חוזרת כל 10 דקות. כל עובד יכול לקבוע לעצמו קצב אחר, בין 5 ל־60 דקות.</p></div><img src="img/red.webp" width="500" height="258" alt="חלון אדום: המשימה עדיין פתוחה. כפתורים: סיימתי, עדיין בעבודה."></li>
+      <li><time>10:55</time><div class="t"><h3>סיימתי</h3><p>נודניקו מוודא שבאמת סיימת, שואל אם צריך משימת המשך ועובר למשימה הבאה.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="screen">
+  <div class="wrap">
+    <div class="head"><h2>כל היום במסך אחד</h2>
+    <div class="seg" role="group" aria-label="מה להציג"><button data-s="main" aria-pressed="true">בהיר</button><button data-s="dark" aria-pressed="false">כהה</button><button data-s="break" aria-pressed="false">בהפסקה</button><button data-s="purim" aria-pressed="false">בפורים</button></div></div>
+    <img id="shot" src="img/main.webp" width="1600" height="1125" alt="המסך הראשי: לוח שנה בצד, המשימה הנוכחית למעלה ורשימת המשימות של היום מתחתיה.">
+    <dl>
+      <div><dt>לוח שנה</dt><dd>יום, שבוע או חודש, ופס שמראה כמה מהמשימות של היום הושלמו.</dd></div>
+      <div><dt>הפסקות</dt><dd>קפה, מטבחון, שיחה או אוכל. התזכורות מחכות עד שחוזרים.</dd></div>
+      <div><dt>סיכום</dt><dd>מה הושלם ומה נשאר פתוח, לפי יום, שבוע או חודש.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="hol" id="hol">
+  <div class="fall" id="fall" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 id="holt">פורים שמח!</h2>
+    <p>בכל חג התוכנה מתלבשת בהתאם, לבד לפי התאריך. אפשר לכבות. ביום כיפור, ביום השואה וביום הזיכרון אין קישוטים.</p>
+    <div class="pick" id="pick" role="group" aria-label="בחירת חג"></div>
+    <button class="line" id="stop" aria-pressed="false">לעצור את התנועה</button>
+  </div>
+</section>
+
+<section class="boss">
+  <div class="wrap two">
+    <div><h2>המנהלת קובעת, העובד מבצע</h2><p>משימות שהמנהלת מגדירה ננעלות בקוד שלה. את המשימות של עצמו העובד משנה חופשי.</p><p>את שם העובד מזינים פעם אחת. מאז הוא נעול, ורק הקוד של המנהלת משנה אותו.</p></div>
+    <div><h2>הכול נשאר במחשב</h2><p>אין שרת, אין הרשמה ואין חשבון. לכל עובד עותק משלו, והמשימות נשמרות רק אצלו.</p><p>מזג האוויר החי כבוי כברירת מחדל. אם מפעילים אותו, כתובת המייל שהזנת ומיקום העיר נשלחים לשירות מזג האוויר הנורווגי MET, ורק אליו.</p></div>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <h2>התקנה</h2>
+    <ol>
+      <li><b>מורידים את הקובץ</b> ולוחצים עליו פעמיים כדי לפתוח אותו.</li>
+      <li><b>מפעילים את קובץ ההתקנה</b> שבתוכו, Nudniko-Setup.</li>
+      <li><b>אם ווינדוס מציג אזהרה כחולה</b>, לוחצים "מידע נוסף" ואז "הפעל בכל זאת". האזהרה מופיעה כי לתוכנה אין חתימה דיגיטלית בתשלום. כדאי לאשר רק קובץ שהורדת מהעמוד הזה.</li>
+      <li><b>מזינים את שם העובד</b>, והמנהלת בוחרת קוד. אי אפשר לשחזר את הקוד, אז כדאי לרשום אותו.</li>
+    </ol>
+    <a class="dl" href="https://github.com/djmotti/nudniko/releases/latest/download/Nudniko-Setup.zip">הורדה לווינדוס</a>
+    <p class="meta">עדכון גרסה: מתקינים מעל הקיימת. המשימות נשארות.</p>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap"><a class="brand" href="index.html">נודניקו</a><nav aria-label="תחתון"><a href="accessibility.html">הצהרת נגישות</a><a href="contact.html">יצירת קשר</a><a href="licenses.html">רישיונות</a><a href="https://github.com/djmotti/nudniko">דף הפרויקט ב־GitHub</a></nav></div></footer>
+
+<div class="a11y">
+  <button id="ab" aria-expanded="false" aria-controls="ap" aria-label="אפשרויות נגישות"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="6" r="2.600" fill="currentColor"/><path d="M6 12.500l11 2 11-2M17 14.500v7M17 21.500l-5 8M17 21.500l5 8"/></svg></button>
+  <div id="ap" role="dialog" aria-label="אפשרויות נגישות" hidden>
+    <div class="size"><span id="sl">גודל טקסט</span><div><button data-z="1" aria-label="להגדיל טקסט">+</button><output id="zo" aria-live="polite">100%</output><button data-z="-1" aria-label="להקטין טקסט">−</button></div></div>
+    <button data-t="contrast" aria-pressed="false" class="wb">לבן על שחור</button>
+    <button data-t="bw" aria-pressed="false" class="bw">שחור על לבן</button>
+    <button data-t="links" aria-pressed="false">הדגשת קישורים</button>
+    <button data-t="space" aria-pressed="false">ריווח שורות ומילים</button>
+    <button data-t="still" aria-pressed="false">עצירת תנועה</button>
+    <button id="ar" class="plain">איפוס</button>
+    <a href="accessibility.html">הצהרת נגישות</a>
+  </div>
+</div>
+<script src="holidays.js"></script>
+<script src="a11y.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

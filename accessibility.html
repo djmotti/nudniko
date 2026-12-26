@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>הצהרת נגישות | נודניקו</title>
+<meta name="description" content="מה הונגש באתר של נודניקו, מה עוד לא נבדק ואיך מדווחים על בעיה.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="anim.css">
+<link rel="stylesheet" href="style.css">
+<script src="a11y-early.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="hero small"><nav aria-label="ראשי"><a href="index.html">עמוד הבית</a><a href="contact.html">יצירת קשר</a><a href="accessibility.html" aria-current=page>נגישות</a><a href="licenses.html">רישיונות</a></nav><div class="wrap"><h1>הצהרת נגישות</h1></div></header>
+<main id="main" class="text"><div class="wrap">
+<p class="lead">האתר נבנה לפי התקן הישראלי ת״י 5568 ברמה AA, שמבוסס על הנחיות WCAG 2.0.</p>
+<h2>מה הונגש</h2>
+<ul><li>אפשר להגיע לכל קישור וכפתור במקלדת, והמיקום מסומן במסגרת.</li><li>בתחילת כל עמוד יש קישור שמדלג ישר לתוכן.</li><li>לתמונות יש תיאור, ולכותרות סדר קבוע שקורא מסך יכול לעבור עליו.</li><li>הניגודיות בין הטקסט לרקע עומדת בדרישות רמה AA.</li><li>העמוד מסתדר מחדש במסך צר ובהגדלת טקסט, בלי גלילה לצדדים.</li><li>אפשר לעצור כל תנועה, והאתר מכבד את ההגדרה "הפחתת תנועה" של המחשב.</li></ul>
+<h2>תפריט הנגישות</h2>
+<p>הכפתור העגול בפינה השמאלית התחתונה פותח תפריט, בכל העמודים:</p>
+<ul><li>גודל טקסט, עד 175%.</li><li>לבן על שחור, או שחור על לבן. אנשים שונים קוראים טוב יותר בצירופים שונים, ולכן יש שניים.</li><li>הדגשת קישורים, ריווח שורות ומילים ועצירת תנועה.</li></ul>
+<p>הבחירה נשמרת בדפדפן הזה בלבד. מקש Escape סוגר את התפריט.</p>
+<h2>איך נבדק</h2>
+<p>האתר נבדק בדפדפן מבוסס Chromium, ברוחב מחשב ובנייד, בבדיקה אוטומטית לפי WCAG 2.1 ברמות A ו־AA ובמעבר על כל העמודים במקלדת.</p>
+<h2>מה עוד לא נבדק</h2>
+<ul><li>האתר לא נבדק עם קורא מסך, ולא עבר בדיקה של מורשה נגישות.</li><li>תוכנת נודניקו עצמה עוד לא עברה בדיקת נגישות.</li><li>ההורדה והדיווח על תקלות נמצאים ב־GitHub, אתר חיצוני שהנגישות שלו לא בשליטתנו.</li></ul>
+<h2>נתקלת בבעיה?</h2>
+<p>כדאי לכתוב באיזה עמוד זה קרה, מה ניסית לעשות ובאיזה דפדפן או קורא מסך השתמשת.</p>
+<p>אפשר לכתוב במייל, בלי חשבון: <a href="mailto:motkalimi@gmail.com?subject=%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA%20%D7%91%D7%A0%D7%95%D7%93%D7%A0%D7%99%D7%A7%D7%95" dir="ltr">motkalimi@gmail.com</a></p>
+<p><a class="dl" href="https://github.com/djmotti/nudniko/issues/new?template=accessibility.yml">דיווח על בעיית נגישות</a></p>
+<p class="meta">הדיווח נפתח ב־GitHub, דורש חשבון שם וגלוי לכולם.</p>
+<p class="meta">ההצהרה עודכנה ב־27 בדצמבר 2026.</p>
+</div></main>
+<footer><div class="wrap"><a class="brand" href="index.html">נודניקו</a><nav aria-label="תחתון"><a href="accessibility.html">הצהרת נגישות</a><a href="contact.html">יצירת קשר</a><a href="licenses.html">רישיונות</a><a href="https://github.com/djmotti/nudniko">דף הפרויקט ב־GitHub</a></nav></div></footer>
+<div class="a11y">
+  <button id="ab" aria-expanded="false" aria-controls="ap" aria-label="אפשרויות נגישות"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="6" r="2.600" fill="currentColor"/><path d="M6 12.500l11 2 11-2M17 14.500v7M17 21.500l-5 8M17 21.500l5 8"/></svg></button>
+  <div id="ap" role="dialog" aria-label="אפשרויות נגישות" hidden>
+    <div class="size"><span id="sl">גודל טקסט</span><div><button data-z="1" aria-label="להגדיל טקסט">+</button><output id="zo" aria-live="polite">100%</output><button data-z="-1" aria-label="להקטין טקסט">−</button></div></div>
+    <button data-t="contrast" aria-pressed="false" class="wb">לבן על שחור</button>
+    <button data-t="bw" aria-pressed="false" class="bw">שחור על לבן</button>
+    <button data-t="links" aria-pressed="false">הדגשת קישורים</button>
+    <button data-t="space" aria-pressed="false">ריווח שורות ומילים</button>
+    <button data-t="still" aria-pressed="false">עצירת תנועה</button>
+    <button id="ar" class="plain">איפוס</button>
+    <a href="accessibility.html">הצהרת נגישות</a>
+  </div>
+</div>
+<script src="a11y.js"></script>
+</body>
+</html>

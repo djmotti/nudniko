@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>יצירת קשר | נודניקו</title>
+<meta name="description" content="דיווח על תקלה, הצעה לשיפור או בעיית נגישות בנודניקו.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="anim.css">
+<link rel="stylesheet" href="style.css">
+<script src="a11y-early.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="hero small"><nav aria-label="ראשי"><a href="index.html">עמוד הבית</a><a href="contact.html" aria-current=page>יצירת קשר</a><a href="accessibility.html">נגישות</a><a href="licenses.html">רישיונות</a></nav><div class="wrap"><h1>יצירת קשר</h1></div></header>
+<main id="main" class="text"><div class="wrap">
+<p class="lead">תקלה, רעיון או שאלה? בוחרים נושא ונפתח טופס קצר ב־GitHub.</p>
+<ul class="go">
+<li><a href="https://github.com/djmotti/nudniko/issues/new?template=bug.yml"><b>משהו לא עובד</b><span>תזכורת שלא קפצה, הודעת שגיאה או בעיה בהתקנה.</span></a></li>
+<li><a href="https://github.com/djmotti/nudniko/issues/new?template=idea.yml"><b>יש לי רעיון</b><span>משהו שחסר בתוכנה או שאפשר לשפר.</span></a></li>
+<li><a href="https://github.com/djmotti/nudniko/issues/new?template=accessibility.yml"><b>בעיית נגישות</b><span>משהו באתר או בתוכנה שקשה לקרוא, לשמוע או להפעיל.</span></a></li>
+</ul>
+<p>אין לך חשבון ב־GitHub? אפשר לכתוב במייל: <a href="mailto:motkalimi@gmail.com" dir="ltr">motkalimi@gmail.com</a></p>
+<h2>לפני ששולחים</h2>
+<ul><li>פנייה דרך GitHub דורשת חשבון (ההרשמה חינם) וגלויה לכולם. לא כותבים בה סיסמאות, את הקוד של המנהלת או פרטים של לקוחות.</li><li>בצילום מסך כדאי לטשטש שמות ומשימות אמיתיות.</li></ul>
+</div></main>
+<footer><div class="wrap"><a class="brand" href="index.html">נודניקו</a><nav aria-label="תחתון"><a href="accessibility.html">הצהרת נגישות</a><a href="contact.html">יצירת קשר</a><a href="licenses.html">רישיונות</a><a href="https://github.com/djmotti/nudniko">דף הפרויקט ב־GitHub</a></nav></div></footer>
+<div class="a11y">
+  <button id="ab" aria-expanded="false" aria-controls="ap" aria-label="אפשרויות נגישות"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="6" r="2.600" fill="currentColor"/><path d="M6 12.500l11 2 11-2M17 14.500v7M17 21.500l-5 8M17 21.500l5 8"/></svg></button>
+  <div id="ap" role="dialog" aria-label="אפשרויות נגישות" hidden>
+    <div class="size"><span id="sl">גודל טקסט</span><div><button data-z="1" aria-label="להגדיל טקסט">+</button><output id="zo" aria-live="polite">100%</output><button data-z="-1" aria-label="להקטין טקסט">−</button></div></div>
+    <button data-t="contrast" aria-pressed="false" class="wb">לבן על שחור</button>
+    <button data-t="bw" aria-pressed="false" class="bw">שחור על לבן</button>
+    <button data-t="links" aria-pressed="false">הדגשת קישורים</button>
+    <button data-t="space" aria-pressed="false">ריווח שורות ומילים</button>
+    <button data-t="still" aria-pressed="false">עצירת תנועה</button>
+    <button id="ar" class="plain">איפוס</button>
+    <a href="accessibility.html">הצהרת נגישות</a>
+  </div>
+</div>
+<script src="a11y.js"></script>
+</body>
+</html>
