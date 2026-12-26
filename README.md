@@ -10,7 +10,6 @@
 - [הורדת הגרסה האחרונה](https://github.com/djmotti/nudniko/releases/latest/download/Nudniko-Setup.zip)
 - [דיווח על תקלה או רעיון](https://github.com/djmotti/nudniko/issues/new/choose)
 - [הצהרת נגישות](https://djmotti.github.io/nudniko/accessibility.html)
-- [רישיונות של גופנים ורכיבים](https://djmotti.github.io/nudniko/licenses.html)
 
 ## התקנה
 
